@@ -1,0 +1,30 @@
+{
+  "title": "COVID-19 Clinical Phenotyping in Oaxaca, Mexico (2020-2022): reproducible notebooks",
+  "upload_type": "software",
+  "description": "Notebooks that regenerate, from the open surveillance data of the Mexican General Directorate of Epidemiology, every table and figure of the manuscript on responsible unsupervised risk stratification for public-health information systems (experiments E0-E26).",
+  "creators": [
+    {
+      "name": "Jiménez-Alcantar, Daniel",
+      "affiliation": "CINVESTAV-IPN"
+    },
+    {
+      "name": "Chapa-Vergara, Sergio Víctor",
+      "affiliation": "CINVESTAV-IPN"
+    },
+    {
+      "name": "Mendoza, Sonia",
+      "affiliation": "CINVESTAV-IPN"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "responsible AI",
+    "design science research",
+    "clustering",
+    "public health",
+    "COVID-19",
+    "Mexico"
+  ],
+  "access_right": "open",
+  "version": "v1.1.0"
+}

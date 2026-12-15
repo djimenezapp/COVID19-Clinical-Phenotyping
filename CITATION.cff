@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "COVID-19 Clinical Phenotyping in Oaxaca, Mexico (2020-2022): reproducible notebooks for a responsible unsupervised risk-stratification artifact"
+type: software
+authors:
+  - family-names: "Jiménez-Alcantar"
+    given-names: "Daniel"
+    email: "daniel.jalcantar@cinvestav.mx"
+    affiliation: "Departamento de Computación, CINVESTAV-IPN"
+  - family-names: "Chapa-Vergara"
+    given-names: "Sergio Víctor"
+    affiliation: "Departamento de Computación, CINVESTAV-IPN"
+  - family-names: "Mendoza"
+    given-names: "Sonia"
+    affiliation: "Departamento de Computación, CINVESTAV-IPN"
+repository-code: "https://github.com/djimenezapp/COVID19-Clinical-Phenotyping"
+license: MIT
+version: "1.1.0"
+date-released: "2026-12-15"
+keywords:
+  - responsible AI
+  - design science research
+  - unsupervised learning
+  - public health information systems
+  - COVID-19
+  - Mexico

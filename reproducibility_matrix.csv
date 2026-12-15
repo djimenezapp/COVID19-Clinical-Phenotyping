@@ -1,0 +1,59 @@
+item,document,notebook_section,output_file,check,expected_in_manuscript,obtained_from_output,status,in_zenodo_v.1.0.0
+Table 1,Main,Design record (no computation),-,Build-evaluate cycles,-,-,not computed,-
+Table 2,Main,Design record (no computation),-,Design requirements,-,-,not computed,-
+Table 3,Main,Cohort (sec. 2),T01_cohorte_por_anio,"Patients, total","152,226","152,226",match,"partly (same name, earlier design: no R3, no age cut-points)"
+Table 4,Main,"E20, E21",T41_E20_estabilidad_k8_11; T43_E21_criterios_verosimilitud,k = 9: stable profiles; global ARI,7 of 9; 0.968,7 of 9; 0.968,match,no
+Table 5,Main,E4,T07_E4_comparacion_algoritmos,Algorithms at k = 9,see table,file present,output present,"partly (same name, earlier design: no R3, no age cut-points)"
+Table 6,Main,"E5, E20",T09_E5_perfiles_clinicos; T42_E20_jaccard_k9_B500,Profiles; stable (Jaccard >= 0.75); P1 and P9 case fatality,9; 7; 0.41% and 22.35%,9; 7; 0.41% and 22.35%,match,"partly (same name, earlier design: no R3, no age cut-points)"
+Table 7,Main,"E14, E20, E25, E28, E30, E16, E22","T33_E14_fuga_cv_anidada; T34, T42, T48, T52, T57, T36, T37, T44, T45",Nested CV AUC (death): nested vs final; DeLong p,0.8885 vs 0.8887; 0.66,0.8885 vs 0.8887; 0.66,match,no
+Table 8,Main,E27,T50_E27_registros_auditoria,"Pattern of 1,818 patients: kept refits",253 of 500,253 of 500,match,no
+Table 9,Main,"E13, E23",T31_E13_auc_delong; T46_E23_ganancia_pronostica,AUC death: profiles + year; simple rule,0.889; 0.900,0.889; 0.900,match,no
+Table 10,Main,E31,T38c_E31_equidad_protocolo_final,"O/E, speakers of Indigenous languages (95% CI)",1.95 (1.81-2.10),1.95 (1.81-2.10),match,no
+Table 11,Main,Summary of Tables 3-10 and S26-S29,-,Assignment status (stable / indeterminate / unstable),91.7 / 6.4 / 1.8 %,computed in T42b (by band); totals in T32b/T42,output present,-
+Table 12,Main,Design record (no computation),-,Design principles,-,-,not computed,-
+Fig. 1,Main,"Diagram (TikZ, figsrc/Fig1.tex)",Fig1.pdf,-,-,-,not computed,no
+Fig. 2,Main,E0 record flow (diagram drawn from T03a),T03a_E0_embudo_registros; Fig2.pdf,Analytic cohort,"152,226","152,226",match,no
+Fig. 3,Main,figs_journal.py (labels + cohort),etiquetas_pacientes.parquet; Fig3.pdf,Patients plotted,"152,226","152,226",match,no
+Fig. 4,Main,"figs_journal.py (T31, T41b, T42, T09)",Fig4.pdf,"Spearman rho, membership vs Jaccard",0.90,0.90,match,no
+Fig. 5,Main,E7; figs_journal.py,T17_E7_lisa_municipios; Fig5.pdf,FDR clusters with queen weights (HH / LL / HL / LH),12 / 9 / 2 / 2,12 / 9 / 2 / 2,match,"partly (same name, earlier design: no R3, no age cut-points)"
+Table S1,ESM,Extraction notebook (Extraccion_COVID_Oaxaca.ipynb),-,Five raw records,-,-,extraction notebook,-
+Table S2,ESM,Parameters (sec. 0),configuracion_y_versiones.json,Hyperparameters,-,file present,output present,no
+Table S3,ESM,E11,T27_E11_barrido_k_extendido; T28_E11_decision_por_criterio,Extended sweep k = 2-16,-,file present,output present,no
+Table S4,ESM,Analytical (no computation),-,Asymptotic cost,-,-,not computed,-
+Table S5,ESM,E10,T21_E10_tiempos_por_n; T22_E10_exponentes; T23_E10_costos_fijos,Measured cost,-,file present,output present,no
+Table S6,ESM,E13,T30b_E13_robustez_bic_resumen,k minimizing BIC,-,file present,output present,no
+Table S7,ESM,E20,T42b_E20_incertidumbre_bandas_B500,Assignment status by membership band,-,file present,output present,no
+Table S8,ESM,"E8, E13",T18_E8_referencias_auc; T31,AUC with and without pneumonia,0.836 (fold mean),see T18_E8_referencias_auc.csv,output present,no
+Table S9,ESM,E14,T34b_E14_letalidad_temporal,Temporal transfer,-,file present,output present,no
+Table S10,ESM,E16,T36_E16_ablacion_entradas,Ablation of inputs,-,file present,output present,no
+Table S11,ESM,E16,T37_E16_ablacion_diseno,Ablation of design choices,-,file present,output present,no
+Table S12,ESM,E26,T49_E26_conciliacion_indices,Indices under one protocol,-,file present,output present,no
+Table S13,ESM,E22,T45_E22_sensibilidad_cortes_edad,Age cut-points,-,file present,output present,no
+Table S14,ESM,E21,T43_E21_criterios_verosimilitud,"BIC, ICL, held-out log-likelihood",-,file present,output present,no
+Table S15,ESM,E20,T41b_E20_perfiles_k8_11,Profiles for k = 8-11,-,file present,output present,no
+Table S16,ESM,E22,T44_E22_sensibilidad_fuzzifier,Fuzzifier sensitivity,-,file present,output present,no
+Table S17,ESM,E23,T46_E23_ganancia_pronostica,Prognostic gain,92%; 22% (12-32%),see T46_E23_ganancia_pronostica.csv,output present,no
+Table S18,ESM,E24,T47_E24_equidad_recalibracion,Recalibration OR,2.96 (2.67-3.28),see T47_E24_equidad_recalibracion.csv,output present,no
+Table S19,ESM,E25,T48_E25_validacion_temporal_loyo,Leave-one-year-out,-,file present,output present,no
+Table S20,ESM,Design record (no computation),-,DSRM activities,-,-,not computed,-
+Table S21,ESM,Design record (no computation),-,Pipeline stages,-,-,not computed,-
+Table S22,ESM,E0,T03_E0_diccionario_datos,Data dictionary: variables documented,29,29,match,no
+Table S23,ESM,E12,T24_E12_pca_retencion; T25_E12_pca_q_particion; T26_E12_pca_municipal,Dimensionality reduction,-,file present,output present,no
+Table S24,ESM,Design record (no computation),-,Algorithm guide,-,-,not computed,-
+Table S25,ESM,E30,T57_E30_bloques_espaciales,Spatial blocks,-,file present,output present,no
+Table S26,ESM,E28,T52_E28_lisa_riesgo_comun; T52b_E28_simulaciones,"Raw-rate nominal detections, queen (mean)",43.9,43.9,match,no
+Table S27,ESM,E29,T53_E29_valor_sobre_edad; T54_E29_diferencias_subgrupo,"Paired difference, profiles added to age + year",+0.009 (0.007-0.011),see T53_E29_valor_sobre_edad.csv,output present,no
+Table S28,ESM,E29,T56_E29_modelo_con_sexo,O/E with sex added (speakers),1.79,see T56_E29_modelo_con_sexo.csv,output present,no
+Table S29,ESM,E27,T51_E27_informe_global_vs_auditado,Failures revealed: global / audited,0 of 5 / 5 of 5,see T51b_E27_resumen_informes.csv,output present,no
+Fig. S1,ESM,E0,F01_E0_eda,-,-,file present,output present,no
+Fig. S2,ESM,E0,F01b_E0_correlaciones,-,-,file present,output present,no
+Fig. S3,ESM,E1,F02_E1_seleccion_k,-,-,file present,output present,"partly (same name, earlier design: no R3, no age cut-points)"
+Fig. S4,ESM,E11,F13_E11_cruce_k9_k10,-,-,file present,output present,no
+Fig. S5,ESM,E2,F03_E2_fcm_indices,-,-,file present,output present,"partly (same name, earlier design: no R3, no age cut-points)"
+Fig. S6,ESM,E3,F04_E3_bic,-,-,file present,output present,"partly (same name, earlier design: no R3, no age cut-points)"
+Fig. S7,ESM,E4,F05_E4_concordancia,-,-,file present,output present,"partly (same name, earlier design: no R3, no age cut-points)"
+Fig. S8,ESM,E12,F11_E12_reduccion_dimensionalidad,-,-,file present,output present,no
+Fig. S9,ESM,E10,F10_E10_complejidad,-,-,file present,output present,no
+Fig. S10,ESM,E6,F07_E6_sensibilidad_anio,-,-,file present,output present,"partly (same name, earlier design: no R3, no age cut-points)"
+Fig. S11,ESM,Diagram (TikZ in supplement.tex),-,-,-,-,not computed,-
+Fig. S12,ESM,E11,F12_E11_k_extendido,-,-,file present,output present,no
